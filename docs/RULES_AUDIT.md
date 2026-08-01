@@ -18,9 +18,9 @@ Verified from the current official pages on 2026-08-01.
 | --- | --- | --- |
 | Fashion API | `server/youcam.ts`, official `cloth-v3` task and polling flow | Implemented; real API call pending |
 | Consumer/retail value | One-off resale try-on plus separate fit-facts evidence | Working fixture experience |
-| Coherent design | Accepted concept, original asset system, responsive implementation | Browser verification pending |
-| Repository | Source, MIT license, setup, tests | Local only; publishing pending |
-| Functional demo | Fixture app | Public HTTPS deployment pending |
-| Video | Demo structure prepared in `DEVPOST_SUBMISSION.md` | Recording pending |
+| Coherent design | Accepted concept, original asset system, responsive implementation | Desktop and mobile browser QA complete; zero console warnings or errors |
+| Repository | Source, MIT license, setup, tests | Public MIT-licensed repository: <https://github.com/gother111/youcam-rethread> |
+| Functional demo | Credential-free fixture app | Public HTTPS deployment with a verified YouCam run pending |
+| Video | Timed script and live-evidence gate in `DEMO_SCRIPT.md` | Recording and upload pending |
 
-No registration, terms acceptance, YouCam account/redeem-code request, public deployment, or Devpost submission has occurred.
+No registration, terms acceptance, YouCam account/redeem-code request, real YouCam API run, public app deployment, demo-video upload, or Devpost submission has occurred.

@@ -32,11 +32,14 @@ Perfect Corp. YouCam AI Clothes Virtual Try-On API, React, TypeScript, Vite, Ver
 
 ## Required links
 
+- Devpost draft: https://devpost.com/software/rethread-krfzyu (project ID `1369437`; not registered or submitted)
 - Live app: `[REQUIRED: public HTTPS URL with verified YouCam run]`
 - Source: https://github.com/gother111/youcam-rethread
 - Demo video: `[REQUIRED: public YouTube/Vimeo URL, 1–3 minutes]`
 
 ## Demo outline, target 2:20
+
+Use the shot-by-shot script and live-evidence gate in [`DEMO_SCRIPT.md`](DEMO_SCRIPT.md).
 
 1. 0:00–0:20: the one-of-one resale problem and evidence split
 2. 0:20–0:55: select all three catalog garments and inspect fit facts

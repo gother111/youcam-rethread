@@ -66,6 +66,7 @@ PUBLIC_APP_ORIGIN=https://your-public-host.example
 - `api/try-on.ts`: server-only task creation and polling route
 - `server/youcam.ts`: official `cloth-v3` adapter and response validation
 - `public/assets/`: project-owned synthetic demo imagery
+- `docs/DEMO_SCRIPT.md`: timed final-video script and live-evidence checklist
 - `docs/`: rules evidence, design system, submission draft, and gates
 - `tests/`: catalog and integration-contract tests
 
