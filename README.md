@@ -10,6 +10,8 @@ The credential-free fixture experience is built with wholly synthetic people and
 
 The interface labels fixture mode and never presents the included generated results as YouCam evidence.
 
+Public source: https://github.com/gother111/youcam-rethread
+
 ## Why secondhand is different
 
 Conventional fashion retail can photograph one style once and sell thousands of copies. A resale shop often has only one item in one condition, so every uncertain purchase risks returning a one-off garment to a small seller. ReThread combines two different kinds of evidence:
@@ -73,6 +75,7 @@ PUBLIC_APP_ORIGIN=https://your-public-host.example
 - [Official rules](https://youcam-api.devpost.com/rules)
 - [Official AI Clothes Virtual Try-On docs](https://docs.perfectcorp.com/reference/ai_clothes)
 - [YouCam API access](https://yce.perfectcorp.com/ai-api)
+- [Public source repository](https://github.com/gother111/youcam-rethread)
 
 ## License
 

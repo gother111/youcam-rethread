@@ -7,10 +7,10 @@
 - [x] Original / Virtual try-on, garment selection, save, loading, result, and error states
 - [x] Real `cloth-v3` create/poll adapter matches the official OpenAPI definition
 - [x] API key remains server-side and browser input is allow-listed
-- [x] Unit tests, TypeScript, and production build pass locally
+- [x] Unit tests, TypeScript, and production build pass locally and from a clean clone
 - [x] Desktop and mobile browser interaction pass with zero console warnings or errors
 - [x] Concept-to-render fidelity review passes with no material mismatch
-- [ ] Public source repository and detected license
+- [x] Public source repository and GitHub-detected MIT license
 
 ## Entrant and live gates
 
@@ -23,5 +23,5 @@
 - [ ] Record task ID, UTC time, selected API, and returned asset as evidence without exposing the key
 - [ ] Confirm anonymous demo access through the judging period
 - [ ] Record and publish a one-to-three-minute YouTube/Vimeo demo
-- [ ] Replace every `[REQUIRED]` marker in the submission draft
+- [ ] Replace the remaining live-app and demo-video `[REQUIRED]` markers in the submission draft
 - [ ] Submit before 2026-08-17 17:45 Stockholm time and preserve confirmation evidence

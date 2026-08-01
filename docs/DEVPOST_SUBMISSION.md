@@ -33,7 +33,7 @@ Perfect Corp. YouCam AI Clothes Virtual Try-On API, React, TypeScript, Vite, Ver
 ## Required links
 
 - Live app: `[REQUIRED: public HTTPS URL with verified YouCam run]`
-- Source: `[REQUIRED: repository URL]`
+- Source: https://github.com/gother111/youcam-rethread
 - Demo video: `[REQUIRED: public YouTube/Vimeo URL, 1–3 minutes]`
 
 ## Demo outline, target 2:20
