@@ -37,6 +37,24 @@ Perfect Corp. YouCam AI Clothes Virtual Try-On API, React, TypeScript, Vite, Ver
 - Source: https://github.com/gother111/youcam-rethread
 - Demo video: `[REQUIRED: public YouTube/Vimeo URL, 1–3 minutes]`
 
+## Live form snapshot
+
+Read-only Devpost checks at `2026-08-01T18:28:33Z` confirmed that the account can register but is
+not registered, submissions are open, and a video is required. Evidence-backed draft values are:
+
+- Submitter type: `Individual` (entrant confirmation required)
+- Country: `Sweden` (entrant confirmation required)
+- App status: `New`
+- Project start date: `08-01-26`, supported by the first Git commit at
+  `2026-08-01T16:36:32+02:00`
+- Existing-project update: not applicable if `New` is adopted
+- Repository: <https://github.com/gother111/youcam-rethread>
+
+The form also requires a feature/value description and three experience answers: what was
+surprising about the API, which overlooked use cases it could serve, and where the build hit a
+technical wall. Keep those three as `PENDING_REAL_YOUCAM_RUN`; fixture-mode behavior cannot be
+presented as API experience.
+
 ## Demo outline, target 2:20
 
 Use the shot-by-shot script and live-evidence gate in [`DEMO_SCRIPT.md`](DEMO_SCRIPT.md).

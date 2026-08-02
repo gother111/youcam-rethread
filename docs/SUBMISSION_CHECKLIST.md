@@ -11,6 +11,7 @@
 - [x] Desktop and mobile browser interaction pass with zero console warnings or errors
 - [x] Concept-to-render fidelity review passes with no material mismatch
 - [x] Public source repository and GitHub-detected MIT license
+- [x] Start date evidenced as `08-01-26` by first Git commit
 
 ## Entrant and live gates
 
@@ -20,6 +21,7 @@
 - [ ] Redeem API units and store the API key only in deployment secrets
 - [ ] Public HTTPS deployment configured with `PUBLIC_APP_ORIGIN`
 - [ ] Fresh YouCam task succeeds for a project-owned source/garment pair
+- [ ] Draft the three required API-experience answers from that real run; do not use fixture-mode claims
 - [ ] Record task ID, UTC time, selected API, and returned asset as evidence without exposing the key
 - [ ] Confirm anonymous demo access through the judging period
 - [ ] Record and publish a one-to-three-minute YouTube/Vimeo demo
